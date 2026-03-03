@@ -1,0 +1,11 @@
+CREATE SEQUENCE seq_registro_consumo
+    START WITH 1
+    INCREMENT BY 1
+    NOCACHE
+    NOCYCLE;
+
+CREATE SEQUENCE seq_tb_users
+    START WITH 1
+    INCREMENT BY 1
+    NOCACHE
+    NOCYCLE;

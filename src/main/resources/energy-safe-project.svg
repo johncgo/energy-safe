@@ -1,0 +1,73 @@
+<svg width="1200" height="627" viewBox="0 0 1200 627" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="627" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#173559"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="60" y1="52" x2="1140" y2="575" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#152842"/>
+      <stop offset="1" stop-color="#1D4167"/>
+    </linearGradient>
+    <linearGradient id="link" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2EE6C3"/>
+      <stop offset="1" stop-color="#48B9FF"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="627" fill="url(#bg)"/>
+  <circle cx="1110" cy="70" r="160" fill="#25507D" opacity="0.25"/>
+  <circle cx="120" cy="590" r="180" fill="#123453" opacity="0.20"/>
+
+  <rect x="60" y="52" width="1080" height="523" rx="20" fill="url(#panel)" stroke="#37638E" stroke-width="2"/>
+
+  <!-- Left column -->
+  <text x="104" y="122" fill="#9FD7FF" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600">
+    Projeto acadêmico (2025) -> case de engenharia (2026)
+  </text>
+
+  <text x="104" y="190" fill="#F3F9FF" font-family="Segoe UI, Arial, sans-serif" font-size="50" font-weight="700">
+    Arquitetura protegida
+  </text>
+  <text x="104" y="246" fill="#F3F9FF" font-family="Segoe UI, Arial, sans-serif" font-size="50" font-weight="700">
+    por testes
+  </text>
+
+  <line x1="104" y1="280" x2="700" y2="280" stroke="#4D769E" stroke-width="2"/>
+
+  <text x="104" y="324" fill="#C8DCF0" font-family="Consolas, 'Courier New', monospace" font-size="21">
+    Spring Boot + JWT + ArchUnit + JUnit + JavaDoc
+  </text>
+  <text x="104" y="372" fill="#8CE1CD" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600">
+    Menos prompt gigante.
+  </text>
+  <text x="104" y="412" fill="#8CE1CD" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600">
+    Mais direção técnica.
+  </text>
+  <text x="104" y="452" fill="#8CE1CD" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600">
+    Qualidade com consistência.
+  </text>
+
+  <!-- Right column: architecture -->
+  <g transform="translate(760 116)">
+    <rect x="0" y="0" width="330" height="56" rx="12" fill="#1B3A5C" stroke="#5F8BB5" stroke-width="1.5"/>
+    <text x="165" y="36" text-anchor="middle" fill="#EDF6FF" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600">Controller</text>
+
+    <rect x="0" y="86" width="330" height="56" rx="12" fill="#1D4563" stroke="#5F8BB5" stroke-width="1.5"/>
+    <text x="165" y="122" text-anchor="middle" fill="#EDF6FF" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600">Service</text>
+
+    <rect x="0" y="172" width="330" height="56" rx="12" fill="#1F4F63" stroke="#5F8BB5" stroke-width="1.5"/>
+    <text x="165" y="208" text-anchor="middle" fill="#EDF6FF" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600">Repository</text>
+
+    <rect x="0" y="258" width="330" height="56" rx="12" fill="#21595F" stroke="#5F8BB5" stroke-width="1.5"/>
+    <text x="165" y="294" text-anchor="middle" fill="#EDF6FF" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600">Database</text>
+
+    <line x1="165" y1="56" x2="165" y2="86" stroke="url(#link)" stroke-width="4" stroke-linecap="round"/>
+    <line x1="165" y1="142" x2="165" y2="172" stroke="url(#link)" stroke-width="4" stroke-linecap="round"/>
+    <line x1="165" y1="228" x2="165" y2="258" stroke="url(#link)" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <line x1="60" y1="548" x2="1140" y2="548" stroke="#3A648A" stroke-width="1"/>
+  <text x="92" y="566" fill="#7FB8E3" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600">
+    Modernização de backend com governança técnica: arquitetura, testes e documentação.
+  </text>
+</svg>
